@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#17203a" />
+    <title>Stadt-Land-Fluss Trainer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Startseite">
+          <span class="brand-mark">SLF</span>
+          <span>Trainer</span>
+        </a>
+        <div class="header-actions">
+          <button class="icon-button" id="themeButton" type="button" aria-label="Farbschema wechseln">◐</button>
+          <button class="profile-button" type="button" aria-label="Profil">
+            <span class="avatar">S</span>
+          </button>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div>
+          <p class="eyebrow" id="dayLabel">Deine tägliche Challenge</p>
+          <h1 id="heroTitle">Lass deinen Wortschatz spielen.</h1>
+        </div>
+        <div class="streak-card" aria-label="Aktuelle Serie">
+          <span class="streak-flame">◆</span>
+          <strong id="streakValue">3</strong>
+          <span>Tag(e)</span>
+        </div>
+      </section>
+
+      <section class="challenge-card" id="challengeCard">
+        <div class="challenge-top">
+          <span class="challenge-label">Challenge</span>
+          <span class="timer" id="timer">01:00</span>
+        </div>
+        <div class="letter-row">
+          <span>Dein Buchstabe</span>
+          <strong id="letterDisplay">M</strong>
+        </div>
+        <form id="answerForm">
+          <div id="answerFields" class="answer-grid"></div>
+          <button class="primary-button" id="submitButton" type="submit">Antworten prüfen</button>
+        </form>
+      </section>
+
+      <section class="stats-grid" aria-label="Lernstatistik">
+        <article class="stat-card">
+          <span>Heute</span>
+          <strong id="todayScore">0</strong>
+          <small>Punkte</small>
+        </article>
+        <article class="stat-card">
+          <span>Wortschatz</span>
+          <strong id="vocabScore">72</strong>
+          <small>Score</small>
+        </article>
+        <article class="stat-card">
+          <span>Beste Serie</span>
+          <strong id="bestStreak">7</strong>
+          <small>Tage</small>
+        </article>
+      </section>
+
+      <section class="section-block">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Trainingsmodus</p>
+            <h2>Finde deine Schwäche</h2>
+          </div>
+        </div>
+        <div class="training-grid">
+          <button class="training-card" type="button" data-category="Natur">
+            <span class="training-icon nature">N</span>
+            <span><strong>Natur</strong><small>Letzter Score: 58%</small></span>
+            <span class="arrow">→</span>
+          </button>
+          <button class="training-card" type="button" data-category="Berufe">
+            <span class="training-icon jobs">B</span>
+            <span><strong>Berufe</strong><small>Letzter Score: 71%</small></span>
+            <span class="arrow">→</span>
+          </button>
+          <button class="training-card" type="button" data-category="Fachwissen">
+            <span class="training-icon knowledge">F</span>
+            <span><strong>Fachwissen</strong><small>Letzter Score: 64%</small></span>
+            <span class="arrow">→</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="result-panel" id="resultPanel" hidden>
+        <div class="result-heading">
+          <h2 id="resultTitle">Auswertung</h2>
+          <button class="icon-button" id="closeResult" type="button" aria-label="Schließen">×</button>
+        </div>
+        <div id="resultList"></div>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
