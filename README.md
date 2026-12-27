@@ -18,6 +18,9 @@ Danach `http://localhost:8080` öffnen.
 
 - Buchstaben-Challenge mit 60-Sekunden-Timer
 - Stadt, Land, Fluss, Beruf, Tier und Pflanze
+- Umschaltbarer Trainingsmodus mit Auswahl von Buchstabe und Kategorie sowie bis zu 20 Beispielen
+- Lokaler Trainingswortschatz aus `Stadt_Land_Fluss_A-Z.txt`; seltene Kombinationen zeigen alle vorhandenen Beispiele
+- Wissenschaftliche Namen sind mit `*` markiert
 - Automatische lokale Antwortauswertung
 - Punkte- und Wortschatzanzeige
 - Trainingskarten für typische Schwächenbereiche

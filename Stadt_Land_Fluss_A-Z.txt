@@ -1,0 +1,527 @@
+﻿STADT · LAND · FLUSS · BERUF · TIER · PFLANZE
+Spielhilfe A–Z
+
+Städte und Flüsse zuerst aus Deutschland, dann aus dem übrigen Europa,
+dann weltweit. Bei Tieren und Pflanzen stehen heimische oder hierzulande
+vertraute Beispiele möglichst vorn. Berufe folgen dem deutschen Sprachgebrauch.
+Länder nach deutschen Namen (UN-Mitgliedstaaten und Vatikanstadt, Auswahl).
+Ä zählt als A, Ö als O, Ü als U. Ein Strich bedeutet keine passende Angabe.
+* Wissenschaftlicher Name. Vorab vereinbaren, ob solche Namen zählen.
+
+[A]
+============================================================================
+Stadt     Aachen, Augsburg, Aschaffenburg, Aalen, Ansbach, Amberg, Aurich,
+          Arnsberg, Altenburg, Apolda, Achim, Andernach, Ahlen, Alzey, Ahaus,
+          Ahrensburg, Attendorn, Alsfeld, Arnstadt, Aschersleben
+Land      Albanien, Andorra, Afghanistan, Ägypten, Algerien, Angola,
+          Antigua und Barbuda, Äquatorialguinea, Argentinien, Armenien,
+          Aserbaidschan, Äthiopien, Australien
+Fluss     Ahr, Aller, Alster, Amper, Altmühl, Argen, Aue, Agger, Abens, Alz,
+          Ammer, Apfelstädt, Aisch, Aare, Arno, Adige, Allier, Amazonas, Amur,
+          Arkansas
+Beruf     Arzt, Anwalt, Apotheker, Architekt, Altenpfleger, Anlagenmechaniker,
+          Augenoptiker, Autor, Astronaut, Archäologe, Anästhesist, Akustiker,
+          Anstreicher, Agraringenieur, Art Director, Ausbilder, Automobilkaufmann,
+          Antiquar, Artist, Astronom
+Tier      Amsel, Aal, Adler, Ameise, Auerhahn, Aaskrähe, Austernfischer,
+          Alpensalamander, Ameisenlöwe, Apfelwickler, Assel, Abendsegler,
+          Alpendohle, Alpensteinbock, Alpaka, Affe, Alligator, Antilope, Anakonda,
+          Axolotl
+Pflanze   Apfelbaum, Ahorn, Aster, Arnika, Akelei, Anemone, Ampfer, Akazie,
+          Alpenveilchen, Augentrost, Alant, Amarant, Aprikosenbaum, Artischocke,
+          Aubergine, Azalee, Aloe, Agave, Ananas, Avocado
+
+[B]
+============================================================================
+Stadt     Berlin, Bremen, Bonn, Bochum, Bielefeld, Braunschweig, Bremerhaven,
+          Bottrop, Bamberg, Bayreuth, Bensheim, Bingen, Buxtehude, Bautzen,
+          Brandenburg, Borken, Brühl, Bergheim, Balingen, Backnang
+Land      Belgien, Belarus, Bosnien und Herzegowina, Bulgarien, Bahamas, Bahrain,
+          Bangladesch, Barbados, Belize, Benin, Bhutan, Bolivien, Botsuana,
+          Brasilien, Brunei, Burkina Faso, Burundi
+Fluss     Bode, Blies, Brenz, Brigach, Breg, Bille, Berkel, Baunach, Bega, Bröl,
+          Bära, Biber, Blau, Bracht, Böhme, Bug, Brahmaputra, Brisbane, Benue
+Beruf     Bäcker, Bauer, Busfahrer, Buchhändler, Bauleiter, Bankkaufmann,
+          Buchhalter, Brauer, Biologe, Berufskraftfahrer, Bibliothekar,
+          Bühnenbildner, Bademeister, Baggerfahrer, Bestatter, Bootsbauer,
+          Buchbinder, Bildhauer, Botaniker, Bergmann
+Tier      Biber, Biene, Buchfink, Blaumeise, Buntspecht, Bussard, Blindschleiche,
+          Bachforelle, Bachstelze, Baummarder, Barsch, Bechsteinfledermaus,
+          Birkhuhn, Brachvogel, Braunbär, Bison, Büffel, Bonobo, Blauwal,
+          Barrakuda
+Pflanze   Buche, Birke, Brennnessel, Brombeere, Birnbaum, Bärlauch, Basilikum,
+          Buschwindröschen, Beifuß, Baldrian, Borretsch, Blaubeere, Buchsbaum,
+          Binse, Bohne, Bunte Kronwicke, Berberitze, Bambus, Banane, Baumwolle
+
+[C]
+============================================================================
+Stadt     Chemnitz, Cottbus, Celle, Coburg, Cuxhaven, Castrop-Rauxel, Crailsheim,
+          Cloppenburg, Coesfeld, Calw, Cham, Coswig, Crimmitschau, Cochem,
+          Clausthal-Zellerfeld, Creglingen, Colditz, Crivitz, Creußen
+Land      Chile, China, Costa Rica, Côte d’Ivoire
+Fluss     Chemnitz, Chamb, Cocker, Clyde, Cher, Charente, Creuse, Corrèze, Célé,
+          Cetina, Chiana, Colorado, Columbia, Connecticut, Chari, Churchill,
+          Chubut
+Beruf     Chemiker, Chirurg, Clown, Chorleiter, Choreograf, Chefarzt,
+          Chefredakteur, Cutter, Controller, Coach, Callcenteragent,
+          Chemielaborant, Chemikant, Comedian, Comiczeichner, Croupier, Cellist,
+          Chauffeur, Concierge, Caterer
+Tier      Chihuahua, Collie, Cockerspaniel, Chow-Chow, Chinchilla, Chamäleon,
+          Clownfisch, Capybara, Chinesischer Alligator,
+          Chinesische Wollhandkrabbe
+Pflanze   Christrose, Chrysantheme, Clematis, Christdorn, Christstern, Chili,
+          Chicorée, Chinakohl, Chinaschilf, Canna, Calla, Cosmea, Cranberry,
+          Currybaum, Chia, Cashewbaum, Camellia*, Cistrose
+
+[D]
+============================================================================
+Stadt     Dresden, Düsseldorf, Dortmund, Duisburg, Darmstadt, Düren, Detmold,
+          Dessau-Roßlau, Delmenhorst, Dachau, Deggendorf, Dinslaken, Datteln,
+          Dieburg, Dillenburg, Dinkelsbühl, Donauwörth, Dormagen, Duderstadt,
+          Ditzingen
+Land      Deutschland, Dänemark, Dominica, Dominikanische Republik, Dschibuti
+Fluss     Donau, Düssel, Diemel, Dreisam, Dahme, Delme, Dinkel, Dill, Drau, Don,
+          Dnepr, Dnister, Douro, Durance, Dordogne, Dee, Darling, Delaware,
+          Detroit
+Beruf     Dachdecker, Dolmetscher, Dirigent, Designer, Detektiv, Dreher, Dozent,
+          Drogist, Drucker, Datenanalyst, Diätassistent, Drehbuchautor,
+          Dekorateur, Diplomat, Denkmalpfleger, Disponent, Dachklempner,
+          Dramaturg, Drechsler, Dermatologe
+Tier      Dachs, Dohle, Damhirsch, Drossel, Dompfaff, Dorsch, Dackel, Distelfink,
+          Döbel, Dungkäfer, Dunkler Wiesenknopf-Ameisenbläuling, Dampfente,
+          Delfin, Dromedar, Dugong, Dingo, Dornteufel, Degu, Dikdik, Drückerfisch
+Pflanze   Distel, Dahlie, Dill, Dinkel, Drahtschmiele, Dost, Diptam, Dotterblume,
+          Douglasie, Duftveilchen, Deutsches Weidelgras, Deutzie, Dicke Bohne,
+          Drachenbaum, Dattelpalme, Durian, Drachenfrucht
+
+[E]
+============================================================================
+Stadt     Essen, Erfurt, Erlangen, Esslingen, Eisenach, Emden, Euskirchen,
+          Elmshorn, Eberswalde, Eschborn, Erding, Ettlingen, Eutin, Einbeck,
+          Emsdetten, Emmendingen, Eisleben, Eilenburg, Eschwege, Ennepetal
+Land      Estland, Ecuador, El Salvador, Eritrea, Eswatini
+Fluss     Elbe, Ems, Eder, Erft, Enz, Elde, Eider, Este, Else, Elz, Emscher,
+          Eschach, Eyach, Eger, Etsch, Enns, Ebro, Euphrat, Essequibo
+Beruf     Elektriker, Erzieher, Ergotherapeut, Eisenbahner, Einzelhandelskaufmann,
+          Elektroniker, Ernährungsberater, Estrichleger, Eventmanager, Einkäufer,
+          Energieberater, Entwicklungsingenieur, Englischlehrer, Elektrotechniker,
+          Edelsteinschleifer, Entbindungspfleger, Empfangskraft, Epidemiologe,
+          Ethnologe, Eiskonditor
+Tier      Eichhörnchen, Elster, Esel, Ente, Eule, Eichelhäher, Eisvogel, Erdkröte,
+          Eidechse, Edelmarder, Eintagsfliege, Europäischer Nerz, Eisente, Elch,
+          Eisbär, Elefant, Emu, Erdmännchen, Eselspinguin
+Pflanze   Eiche, Efeu, Esche, Erle, Eibe, Erdbeere, Edelweiß, Ehrenpreis,
+          Eisenhut, Eisenkraut, Enzian, Espe, Eberesche, Erbse, Estragon, Endivie,
+          Eibisch, Edelwicke, Engelstrompete, Eukalyptus
+
+[F]
+============================================================================
+Stadt     Frankfurt, Freiburg, Fürth, Flensburg, Fulda, Freising, Friedrichshafen,
+          Freiberg, Freudenstadt, Füssen, Falkensee, Fellbach, Friedberg,
+          Forchheim, Frechen, Filderstadt, Fritzlar, Frankenthal, Fehmarn,
+          Finsterwalde
+Land      Finnland, Frankreich, Fidschi
+Fluss     Fulda, Fils, Freiberger Mulde, Fränkische Saale, Flöha, Fichtenohe,
+          Felda, Fuhse, Fichtelnaab, Fränkische Rezat, Fliede, Forth, Foyle,
+          Fraser, Fly, Fitzroy
+Beruf     Friseur, Förster, Feuerwehrmann, Fotograf, Florist, Fliesenleger,
+          Fischer, Fleischer, Fahrlehrer, Flugbegleiter, Fluglotse, Facharzt,
+          Feinmechaniker, Fitnesstrainer, Finanzberater, Fassadenbauer,
+          Fahrradmonteur, Fremdenführer, Filmregisseur, Fußpfleger
+Tier      Fuchs, Feldhase, Fasan, Frosch, Fischotter, Fledermaus, Feldmaus, Falke,
+          Feldlerche, Feuersalamander, Feldhamster, Fliege, Floh, Forelle,
+          Fischadler, Fink, Fregattvogel, Flamingo, Faultier, Flughund
+Pflanze   Fichte, Flieder, Farn, Fingerhut, Feldsalat, Fenchel, Frauenmantel,
+          Forsythie, Fingerkraut, Flockenblume, Färberkamille, Fetthenne, Fuchsie,
+          Felsenbirne, Feuerdorn, Flachs, Frühlingszwiebel, Feigenbaum, Freesie,
+          Fächerpalme
+
+[G]
+============================================================================
+Stadt     Gießen, Göttingen, Gera, Görlitz, Gelsenkirchen, Gütersloh, Greifswald,
+          Gotha, Goslar, Gladbeck, Gummersbach, Garbsen, Geldern, Germering,
+          Göppingen, Geesthacht, Gelnhausen, Grimma
+Land      Griechenland, Gabun, Gambia, Georgien, Ghana, Grenada, Guatemala,
+          Guinea, Guinea-Bissau, Guyana
+Fluss     Gera, Glan, Günz, Gose, Göltzsch, Große Aue, Große Röder, Glems,
+          Gelster, Gerdau, Garonne, Guadalquivir, Guadiana, Glomma, Ganges,
+          Gambia, Godavari, Green River
+Beruf     Gärtner, Grafiker, Goldschmied, Glaser, Gebäudereiniger, Gerüstbauer,
+          Geologe, Geograf, Gitarrenlehrer, Grundschullehrer, Gutachter, Gastwirt,
+          Geigenbauer, Gießer, Gerichtsvollzieher, Gleisbauer, Gynäkologe,
+          Gesundheitsberater, Graveur, Galvaniseur
+Tier      Gans, Grashüpfer, Goldammer, Grünspecht, Graureiher, Gimpel, Grasfrosch,
+          Gartenschläfer, Gelbbauchunke, Gämse, Gepard, Giraffe, Gorilla, Gnu,
+          Gecko, Gazelle, Gürteltier, Grauwal, Garnele
+Pflanze   Gänseblümchen, Glockenblume, Gerste, Gurke, Ginster, Goldregen, Giersch,
+          Gänsefingerkraut, Gundermann, Günsel, Grünkohl, Gartenkresse, Geranie,
+          Gladiole, Goldrute, Geißblatt, Ginkgo, Granatapfel, Grapefruit, Guave
+
+[H]
+============================================================================
+Stadt     Hamburg, Hannover, Heidelberg, Halle, Hagen, Heilbronn, Hamm, Herne,
+          Hildesheim, Hanau, Hürth, Hof, Herford, Homburg, Hattingen, Hameln,
+          Husum, Heidenheim, Herten, Hoyerswerda
+Land      Haiti, Honduras
+Fluss     Havel, Hunte, Hase, Hönne, Helme, Hörsel, Haune, Hamme, Henne, Haller,
+          Heller, Holtemme, Hérault, Humber, Hudson, Huang He, Hooghly
+Beruf     Hausmeister, Hebamme, Hausarzt, Hotelfachmann, Heizungsbauer,
+          Hufschmied, Holzmechaniker, Hörakustiker, Hafenarbeiter, Heilpraktiker,
+          Historiker, Hauswirtschafter, Hundetrainer, Hautarzt, Hochschullehrer,
+          Hotelier, Handelsvertreter, Haustechniker, Holzbildhauer, Hutmacher
+Tier      Hund, Hase, Hirsch, Huhn, Hummel, Habicht, Hamster, Hecht, Hornisse,
+          Hausmaus, Haussperling, Hermelin, Haubentaucher, Höckerschwan,
+          Haselmaus, Hirschkäfer, Hering, Hai, Hyäne, Hummer
+Pflanze   Hasel, Holunder, Hagebuttenrose, Hainbuche, Hahnenfuß, Hafer,
+          Heidekraut, Himbeere, Heidelbeere, Hirtentäschel, Hopfen, Hyazinthe,
+          Hortensie, Hornveilchen, Hauswurz, Herbstzeitlose, Huflattich, Hirse,
+          Hibiskus, Hanf
+
+[I]
+============================================================================
+Stadt     Ingolstadt, Iserlohn, Idstein, Ilmenau, Itzehoe, Idar-Oberstein,
+          Ibbenbüren, Ingelheim, Illertissen, Isny, Iphofen, Immenstadt,
+          Ingelfingen, Isselburg, Innsbruck, Istanbul, Izmir, Imola, Inverness
+Land      Irland, Island, Italien, Indien, Indonesien, Irak, Iran, Israel
+Fluss     Isar, Inn, Ilm, Iller, Itz, Inde, Ilse, Isen, Ise, Issel, Ihme, IJssel,
+          Isère, Isel, Iskar, Indus, Irrawaddy, Irtysch, Iguazú
+Beruf     Ingenieur, Informatiker, Installateur, Innenarchitekt, Immobilienmakler,
+          Industriekaufmann, Industriemechaniker, Illustrator, Imker, Internist,
+          Insolvenzverwalter, Inspekteur, Industriedesigner, IT-Berater,
+          Investmentbanker, Instrumentenbauer, Intensivpfleger, Isolierer,
+          Industriekletterer, Immunologe
+Tier      Igel, Iltis, Ibis, Islandpferd, Iberischer Luchs, Iberischer Steinbock,
+          Indischer Elefant, Impala, Indri, Irbis, Inselgraufuchs, Inlandtaipan,
+          Isländischer Schäferhund
+Pflanze   Iris, Immergrün, Igelkolben, Immenblatt, Islandmohn,
+          Italienische Strohblume, Indisches Springkraut, Ingwer, Indigopflanze,
+          Indianerbanane, Impatiens*
+
+[J]
+============================================================================
+Stadt     Jena, Jever, Jülich, Jüterbog, Jessen, Joachimsthal, Jöhstadt, Jüchen,
+          Jerichow, Jarmen, Johanngeorgenstadt, Jablonec, Jerez, Jaén, Jerusalem,
+          Jakarta, Johannesburg, Jaipur
+Land      Jamaika, Japan, Jemen, Jordanien
+Fluss     Jagst, Jossa, Jeetzel, Jade, Jachen, Jümme, Jizera, Júcar, Jordan,
+          Jangtse, Jenissei, James River, Jhelam, Japurá, Jubba, Juruá
+Beruf     Journalist, Jurist, Jäger, Juwelier, Justizfachangestellter,
+          Justizvollzugsbeamter, Jugendbetreuer, Jugendtrainer, Jazzmusiker,
+          Jongleur, Jockey, Justiziar, Jobcoach, Jachtbauer, Judolehrer
+Tier      Jagdhund, Jagdfasan, Junikäfer, Juchtenkäfer, Johannisbeerspanner,
+          Jaguar, Jaguarundi, Javanashorn, Jemenchamäleon, Japanmakak,
+          Japanischer Riesensalamander, Jungfernkranich
+Pflanze   Johanniskraut, Johannisbeere, Jakobskreuzkraut, Jungfer im Grünen,
+          Japanischer Ahorn, Jasmin, Japanische Kirsche, Judenbaum, Jiaogulan,
+          Jojoba, Jackfruchtbaum, Jute
+
+[K]
+============================================================================
+Stadt     Köln, Kiel, Kassel, Karlsruhe, Koblenz, Krefeld, Kaiserslautern,
+          Konstanz, Kempten, Kleve, Kerpen, Kitzingen, Kehl, Kirchheim, Kulmbach,
+          Kronberg, Königstein, Kaufbeuren, Königsbrunn, Korbach
+Land      Kroatien, Kambodscha, Kamerun, Kanada, Kap Verde, Kasachstan, Katar,
+          Kenia, Kirgisistan, Kiribati, Kolumbien, Komoren, Kongo (Republik),
+          Kongo (Demokratische Republik), Kuba, Kuwait
+Fluss     Kinzig, Kocher, Kyll, Kahl, Körsch, Kander, Kammel, Kessel,
+          Kleine Kinzig, Kupa, Kama, Kongo, Kasai, Karun, Krishna, Kanawha,
+          Kolyma
+Beruf     Koch, Kellner, Krankenpfleger, Kaufmann, Konditor, Klempner,
+          Kraftfahrer, Kameramann, Kfz-Mechatroniker, Kassierer, Kinderarzt,
+          Künstler, Kardiologe, Kapitän, Karosseriebauer, Kosmetiker, Kranführer,
+          Kurierfahrer, Küster, Klavierbauer
+Tier      Katze, Kuh, Kaninchen, Krähe, Kuckuck, Karpfen, Kohlmeise, Kranich,
+          Kreuzotter, Kröte, Käfer, Kleiber, Kormoran, Krabbe, Kiebitz,
+          Kegelrobbe, Kamel, Känguru, Koala, Krokodil
+Pflanze   Kiefer, Kastanie, Klee, Klatschmohn, Kamille, Kornblume, Kartoffel,
+          Kirsche, Kürbis, Kohl, Karotte, Krokus, Kümmel, Kapuzinerkresse,
+          Knoblauch, Königskerze, Kornelkirsche, Kresse, Kaktus, Kokospalme
+
+[L]
+============================================================================
+Stadt     Leipzig, Lübeck, Leverkusen, Ludwigshafen, Lünen, Landshut, Lüneburg,
+          Limburg, Ludwigsburg, Lippstadt, Lörrach, Leer, Langen, Lingen, Lindau,
+          Landau, Lüdenscheid, Lemgo, Laatzen
+Land      Lettland, Liechtenstein, Litauen, Luxemburg, Laos, Lesotho, Libanon,
+          Liberia, Libyen
+Fluss     Lahn, Lech, Lippe, Leine, Lausitzer Neiße, Lenne, Lohr, Lesum, Lauter,
+          Luppe, Lühe, Lieser, Leda, Loisach, Limmat, Loire, Lena, Limpopo,
+          Luangwa, Lualaba
+Beruf     Lehrer, Landwirt, Lokführer, Lackierer, Logopäde, Laborant,
+          Landschaftsgärtner, Lektor, Lederer, Lagerist, Lichttechniker,
+          Luftverkehrskaufmann, Leichtathletiktrainer, Lebensmitteltechniker,
+          Ladenbauer, Landvermesser, Lkw-Fahrer, Lüftungsbauer, Lohnbuchhalter,
+          Liftwart
+Tier      Luchs, Lachs, Lerche, Laubfrosch, Libelle, Löffelente, Lachmöwe,
+          Laufkäfer, Laubheuschrecke, Löffler, Langohrigel, Lemming, Leopard,
+          Löwe, Lama, Leguan, Lemur, Lippenbär, Leistenkrokodil, Languste
+Pflanze   Linde, Löwenzahn, Lärche, Lilie, Lavendel, Leberblümchen, Lungenkraut,
+          Lauch, Lein, Lupine, Liebstöckel, Lichtnelke, Liguster, Löffelkraut,
+          Löwenmäulchen, Lattich, Lorbeer, Linse, Lotus, Litschi
+
+[M]
+============================================================================
+Stadt     München, Mainz, Mannheim, Münster, Magdeburg, Mönchengladbach, Marburg,
+          Mülheim, Moers, Minden, Memmingen, Meißen, Marl, Merseburg, Meerbusch,
+          Mettmann, Meppen, Mosbach, Maintal, Michelstadt
+Land      Malta, Moldau, Monaco, Montenegro, Madagaskar, Malawi, Malaysia,
+          Malediven, Mali, Marokko, Marshallinseln, Mauretanien, Mauritius,
+          Mexiko, Mikronesien, Mongolei, Mosambik, Myanmar
+Fluss     Main, Mosel, Mulde, Murg, Mangfall, Möhne, Murr, Milde, Mindel, Maisach,
+          Moosach, Maas, Mur, Moldau, Marne, Mississippi, Missouri, Mekong,
+          Murray
+Beruf     Maler, Maurer, Metzger, Mechaniker, Mechatroniker, Musiker,
+          Mathematiker, Mediengestalter, Maskenbildner, Müller, Modedesigner,
+          Maschinenbauer, Meteorologe, Möbelpacker, Müllwerker, Masseur,
+          Mikrobiologe, Museumsführer, Monteur, Materialprüfer
+Tier      Maus, Maulwurf, Marder, Meise, Möwe, Marienkäfer, Mücke, Maikäfer,
+          Mauersegler, Mäusebussard, Molch, Murmeltier, Mufflon, Maulesel,
+          Meerschweinchen, Mungo, Mandrill, Mantarochen, Moschusochse, Maultier
+Pflanze   Mohn, Margerite, Maiglöckchen, Moos, Minze, Melisse, Möhre, Mais, Malve,
+          Meerrettich, Majoran, Mandelbaum, Mirabelle, Mangold, Mauerpfeffer,
+          Mistel, Magnolie, Maulbeerbaum, Mango, Melone
+
+[N]
+============================================================================
+Stadt     Nürnberg, Neuss, Neuwied, Nordhausen, Neubrandenburg, Neumünster,
+          Norderstedt, Neustrelitz, Neu-Ulm, Nördlingen, Nienburg, Nettetal,
+          Nürtingen, Naumburg, Neu-Isenburg, Nagold, Neuruppin, Norden, Northeim,
+          Neckarsulm
+Land      Niederlande, Nordmazedonien, Norwegen, Namibia, Nauru, Nepal,
+          Neuseeland, Nicaragua, Niger, Nigeria, Nordkorea
+Fluss     Neckar, Nahe, Nidda, Nidder, Naab, Neiße, Niers, Nuthe, Nette, Nagold,
+          Nister, Nied, Nieste, Norderelbe, Narva, Newa, Nil, Niger, Nelson,
+          Niagara
+Beruf     Notar, Notarzt, Nachtwächter, Näher, Neurologe, Netzwerkadministrator,
+          Nachrichtensprecher, Naturfotograf, Nageldesigner, Neurochirurg,
+          Notfallsanitäter, Nautiker, Nachrichtentechniker, Nachhilfelehrer,
+          Nanotechnologe, Nephrologe, Nuklearmediziner, Nutzfahrzeugmechaniker
+Tier      Nachtigall, Nashornkäfer, Nutria, Natter, Nachtigallgrashüpfer,
+          Neuntöter, Nebelkrähe, Nilgans, Nachtfalter, Nerz, Nandu, Nashorn,
+          Nilpferd, Narwal, Nasenbär, Nacktmull, Numbat, Netzpython
+Pflanze   Nelke, Narzisse, Nachtkerze, Natternkopf, Nachtviole, Nachtschatten,
+          Nieswurz, Nessel, Nadelbinse, Natternzunge, Nelkenwurz, Nordmanntanne,
+          Nektarinenbaum, Nussbaum
+
+[O]
+============================================================================
+Stadt     Offenbach, Osnabrück, Oldenburg, Oberhausen, Offenburg, Oberursel,
+          Oranienburg, Oppenheim, Olpe, Oelde, Osterode, Ottweiler, Oberkirch,
+          Oschatz, Ochsenfurt, Oerlinghausen, Ober-Ramstadt, Oestrich-Winkel
+Land      Österreich, Oman, Osttimor
+Fluss     Oder, Oker, Ohm, Oste, Odenbach, Orla, Ohre, Obere Argen, Oos, Ostrach,
+          Our, Oise, Oglio, Oka, Ob, Orinoco, Oranje, Ohio, Ottawa, Okavango
+Beruf     Optiker, Orthopäde, Oberarzt, Ofenbauer, Opernsänger, Organist,
+          Orchestermusiker, Online-Redakteur, Onkologe, Objektbetreuer, Obstbauer,
+          Orgelbauer, Orthopädietechniker, Operationstechnischer Assistent,
+          Ozeanograf, Oberkellner
+Tier      Otter, Ochse, Ohrwurm, Ortolan, Ostseehering, Ozelot, Orang-Utan, Okapi,
+          Opossum, Orca, Oktopus, Oryxantilope, Ohrrobbe, Ochsenfrosch
+Pflanze   Oregano, Orchidee, Odermennig, Osterglocke, Ochsenauge, Ochsenzunge,
+          Ölrettich, Ölweide, Osterluzei, Oleander, Olivenbaum, Orangenbaum, Okra,
+          Opuntie
+
+[P]
+============================================================================
+Stadt     Potsdam, Paderborn, Passau, Pforzheim, Pirmasens, Plauen, Peine, Pirna,
+          Papenburg, Pinneberg, Prenzlau, Pfungstadt, Pulheim, Pfaffenhofen,
+          Parchim, Petershagen, Pfullingen, Perleberg, Plettenberg, Pegnitz
+Land      Polen, Portugal, Pakistan, Palau, Panama, Papua-Neuguinea, Paraguay,
+          Peru, Philippinen
+Fluss     Peene, Pleiße, Pegnitz, Paar, Pader, Prüm, Parthe, Pfinz, Panke, Pfrimm,
+          Pulsnitz, Po, Piave, Poltwa, Pruth, Paraná, Paraguay, Potomac
+Beruf     Polizist, Pilot, Postbote, Pfleger, Pfarrer, Physiotherapeut,
+          Psychologe, Programmierer, Pianist, Prokurist, Professor, Pathologe,
+          Pferdewirt, Produktionsleiter, Personalberater, Plakatierer,
+          Parkettleger, Polsterer, Podologe, Pharmazeut
+Tier      Pferd, Pony, Pfau, Pudel, Pirol, Pute, Prachtlibelle, Plötze,
+          Papageitaucher, Pelikan, Papagei, Panther, Panda, Puma, Pinguin,
+          Pottwal, Pavian, Piranha, Python
+Pflanze   Pappel, Primel, Petersilie, Pfefferminze, Pfingstrose, Pflaume,
+          Pastinake, Porree, Preiselbeere, Petunie, Phlox, Pfaffenhütchen,
+          Pilzkraut, Platane, Pfirsichbaum, Paprika, Palme, Papaya, Passionsblume,
+          Pfeffer
+
+[Q]
+============================================================================
+Stadt     Quedlinburg, Quickborn, Quakenbrück, Querfurt, Quimper, Quarteira,
+          Quillan, Quimperlé, Quito, Québec, Qingdao, Quanzhou, Quezon City,
+          Quetta, Quincy, Queenstown, Quilmes, Quibdó
+Land      –
+Fluss     Queich, Querne, Queugne, Quinebaug, Queanbeyan, Qu’Appelle, Qiantang
+Beruf     Qualitätsprüfer, Qualitätsmanager, Quantenphysiker, Quartiersmanager,
+          Quellenforscher, Quarzglasbläser, Querflötenlehrer, Quizmoderator
+Tier      Qualle, Quappe, Quelljungfer, Quagga-Dreikantmuschel, Quokka, Quoll,
+          Quetzal
+Pflanze   Quecke, Quendel, Quitte, Quellkraut, Queller, Quinoa,
+          Quirlblättriger Salbei, Quercus*
+
+[R]
+============================================================================
+Stadt     Rüsselsheim, Rostock, Regensburg, Remscheid, Recklinghausen, Reutlingen,
+          Rosenheim, Ravensburg, Rastatt, Ratingen, Rheine, Riesa, Rodgau,
+          Rüdesheim, Rendsburg, Rudolstadt, Rotenburg, Radolfzell, Rottweil, Roth
+Land      Rumänien, Russland, Ruanda
+Fluss     Rhein, Ruhr, Regnitz, Regen, Rur, Rems, Rednitz, Rodach, Rott, Riß,
+          Rotach, Recknitz, Rhin, Röder, Reuss, Rhône, Rio Grande, Rufiji
+Beruf     Richter, Rechtsanwalt, Redakteur, Rettungssanitäter, Radiologe,
+          Reiseleiter, Reinigungskraft, Regisseur, Raumausstatter, Reitlehrer,
+          Restaurantfachmann, Rundfunksprecher, Rohrleitungsbauer,
+          Rettungsschwimmer, Restaurator, Requisiteur, Reporter,
+          Reisebürokaufmann, Rentenberater, Rezeptionist
+Tier      Reh, Rind, Rotfuchs, Ratte, Rotkehlchen, Ringelnatter, Rabe, Regenwurm,
+          Reiher, Rebhuhn, Rothirsch, Rotmilan, Raupe, Rohrweihe, Rotfeder,
+          Rentier, Robbe, Rochen, Rhesusaffe, Riesentukan
+Pflanze   Rose, Roggen, Raps, Ringelblume, Rotbuche, Rotklee, Rainfarn, Rhabarber,
+          Rettich, Radieschen, Rote Bete, Rosmarin, Rittersporn, Rhododendron,
+          Rohrkolben, Robinie, Rucola, Rizinus, Reis, Riesenmammutbaum
+
+[S]
+============================================================================
+Stadt     Stuttgart, Saarbrücken, Schwerin, Siegen, Solingen, Salzgitter,
+          Schweinfurt, Speyer, Suhl, Sindelfingen, Stralsund, Schwetzingen, Stade,
+          Singen, Soest, Schwerte, Schwabach, Sankt Augustin, Schwedt
+Land      San Marino, Schweden, Schweiz, Serbien, Slowakei, Slowenien, Spanien,
+          Salomonen, Sambia, Samoa, Saudi-Arabien, Senegal, Seychellen,
+          Sierra Leone, Simbabwe, Singapur, Somalia, Sri Lanka, Südafrika,
+          Südkorea
+Fluss     Spree, Saale, Saar, Sieg, Schwalm, Selz, Sinn, Stever, Schussen,
+          Schwarze Elster, Saalach, Salzach, Seine, Save, Shannon, Schelde,
+          Senegal, Sambesi
+Beruf     Schreiner, Schlosser, Schäfer, Schneider, Schauspieler, Sänger,
+          Steuerberater, Sozialarbeiter, Schornsteinfeger, Schweißer,
+          Straßenbauer, Steinmetz, Sekretär, Soldat, Sportlehrer,
+          Sicherheitsdienstmitarbeiter, Schuhmacher, Softwareentwickler,
+          Speditionskaufmann, Stuckateur
+Tier      Schaf, Schwein, Storch, Schwan, Spatz, Specht, Schwalbe, Schmetterling,
+          Schnecke, Schlange, Spinne, Star, Seehund, Steinmarder, Salamander,
+          Steinadler, Seepferdchen, Skorpion, Schimpanse, Strauß
+Pflanze   Sonnenblume, Schneeglöckchen, Salbei, Schnittlauch, Sauerampfer,
+          Sumpfdotterblume, Schlüsselblume, Schafgarbe, Schlehe, Schilf,
+          Spitzwegerich, Stiefmütterchen, Stachelbeere, Sonnenhut, Spinat,
+          Spargel, Sellerie, Senf, Sommerflieder, Sojabohne
+
+[T]
+============================================================================
+Stadt     Trier, Tübingen, Troisdorf, Teltow, Tuttlingen, Torgau, Taunusstein,
+          Traunstein, Tangermünde, Tettnang, Tönisvorst, Tirschenreuth, Templin,
+          Tornesch, Trossingen, Torgelow, Telgte, Treuchtlingen, Thale
+Land      Tschechien, Türkei, Tadschikistan, Tansania, Thailand, Togo, Tonga,
+          Trinidad und Tobago, Tschad, Tunesien, Turkmenistan, Tuvalu
+Fluss     Tauber, Trave, Treene, Tollense, Twiste, Tanger, Töss, Traun, Tessin,
+          Themse, Tiber, Tajo, Theiß, Tigris, Tennessee, Tocantins, Tarim, Tana
+Beruf     Tischler, Tierarzt, Taxifahrer, Techniker, Tätowierer, Tänzer, Texter,
+          Tierpfleger, Tontechniker, Therapeut, Trainer, Trockenbauer, Töpfer,
+          Tankwart, Tiefbauer, Tischtennistrainer, Tierheilpraktiker,
+          Turmkranführer, Tonmeister, Theaterpädagoge
+Tier      Taube, Teichhuhn, Turmfalke, Tannenmeise, Tagpfauenauge, Teichmolch,
+          Turteltaube, Tausendfüßer, Trauerschnäpper, Tintenfisch, Thunfisch,
+          Truthahn, Tiger, Tapir, Tukan, Tarantel, Trampeltier, Termite, Tigerhai,
+          Tasmanischer Teufel
+Pflanze   Tanne, Tulpe, Taubnessel, Thymian, Tomate, Traubeneiche, Tollkirsche,
+          Tausendgüldenkraut, Tränendes Herz, Traubenkirsche, Trollblume, Tagetes,
+          Topinambur, Thuja, Tüpfelfarn, Tabak, Teestrauch, Tamarinde, Tamariske,
+          Teakbaum
+
+[U]
+============================================================================
+Stadt     Ulm, Unna, Uelzen, Überlingen, Uetersen, Usingen, Ulmen,
+          Unterschleißheim, Uffenheim, Uslar, Ueckermünde, Ummerstadt,
+          Uebigau-Wahrenbrück, Utrecht, Uppsala, Udine
+Land      Ukraine, Ungarn, Uganda, Uruguay, Usbekistan
+Fluss     Unstrut, Uecker, Urft, Uchte, Ulster, Usa, Untere Argen, Ussel,
+          Unkenbach, Ure, Ural, Ume älv, Una, Usk, Ubangi, Uruguay, Ucayali,
+          Usumacinta
+Beruf     Uhrmacher, Übersetzer, Unternehmer, Urologe, Umwelttechniker,
+          Unternehmensberater, Unfallchirurg, Universitätsprofessor,
+          Umweltingenieur, Unternehmensjurist, Untersuchungsrichter, Umzugshelfer,
+          Unterwasserfotograf, Urkundenübersetzer, U-Bahn-Fahrer, Umweltberater
+Tier      Uhu, Unke, Uferschwalbe, Uferschnepfe, Ukelei, Uralkauz, Uferfliege,
+          Uakari, Unzertrennlicher, Urson
+Pflanze   Ulme, Ufersegge, Ungarischer Flieder, Usambaraveilchen,
+          Urweltmammutbaum, Urdbohne
+
+[V]
+============================================================================
+Stadt     Viersen, Villingen-Schwenningen, Vechta, Velbert, Völklingen, Verden,
+          Vaihingen, Viernheim, Varel, Vreden, Voerde, Vlotho, Volkach, Viechtach,
+          Verl, Visselhövede, Venedig, Verona, Valencia
+Land      Vatikanstadt, Vereinigtes Königreich, Vanuatu, Venezuela,
+          Vereinigte Arabische Emirate, Vereinigte Staaten von Amerika, Vietnam
+Fluss     Vils, Vechte, Vichtbach, Vöckla, Vorderrhein, Verzasca, Vienne, Vilaine,
+          Vardar, Volturno, Vaal, Volta, Victoria River
+Beruf     Verkäufer, Versicherungskaufmann, Verwaltungsfachangestellter, Verleger,
+          Vermessungstechniker, Veranstaltungstechniker, Verfahrensmechaniker,
+          Vertriebsleiter, Violinist, Visagist, Veterinär, Virologe,
+          Verkehrsplaner, Vulkanologe, Verpackungsentwickler, Verbraucherschützer,
+          Vermögensberater, Vorarbeiter, Vollzugsbeamter
+Tier      Viper, Viehbremse, Vierfleck, Vogelspinne, Vampirfledermaus, Vikunja,
+          Vielfraß, Vaquita
+Pflanze   Veilchen, Vergissmeinnicht, Vogelmiere, Vogelbeere, Vogelkirsche,
+          Vogelwicke, Vogelknöterich, Vierblättrige Einbeere, Verbene,
+          Vexiernelke, Venusfliegenfalle, Vanille
+
+[W]
+============================================================================
+Stadt     Wiesbaden, Würzburg, Wuppertal, Wolfsburg, Worms, Witten, Weimar,
+          Wetzlar, Wilhelmshaven, Waiblingen, Wismar, Wesel, Weinheim, Wittenberg,
+          Weilburg, Warendorf, Winsen, Wernigerode, Wedel, Wertheim
+Land      –
+Fluss     Weser, Werra, Wupper, Weiße Elster, Wörnitz, Wutach, Wertach, Wied,
+          Wiese, Wümme, Wipper, Weschnitz, Werse, Warnow, Würm, Weichsel, Wolga,
+          Waal, Waikato
+Beruf     Winzer, Wissenschaftler, Webdesigner, Werkzeugmacher, Waldarbeiter,
+          Wärmetechniker, Wirtschaftsprüfer, Werbetexter, Wachmann, Wirt,
+          Wirtschaftsingenieur, Wettermoderator, Wasserbauer, Weinhändler, Wagner,
+          Wäscher, Werkstattleiter, Wildhüter, Werksarzt, Wirtschaftsredakteur
+Tier      Wolf, Wildschwein, Waschbär, Wiesel, Wachtel, Wespe, Wels, Waldkauz,
+          Wühlmaus, Wanderfalke, Wiedehopf, Wasseramsel, Wildkatze, Weißstorch,
+          Wisent, Wal, Walross, Waran, Wombat, Walhai
+Pflanze   Weide, Weizen, Waldmeister, Walnussbaum, Wegwarte, Wiesenschaumkraut,
+          Weißdorn, Weißtanne, Wermut, Wacholder, Winterling, Wicke, Wilde Möhre,
+          Weinrebe, Waldrebe, Weißklee, Wasserlinse, Weidenröschen, Wirsing,
+          Wassermelone
+
+[X]
+============================================================================
+Stadt     Xanten, Xanthi, Xàtiva, Xalapa, Xi’an, Xiamen, Xining, Xuzhou,
+          Xiangyang, Xinyang, Xinxiang, Xianyang, Xingtai, Xiaogan, Xinyu,
+          Xuancheng, Xichang, Xiangtan, Xuchang
+Land      –
+Fluss     Xanthos, Xingu, Xi Jiang, Xin Jiang, Xiang Jiang
+Beruf     Xylofonist, Xylograf
+Tier      Xenopus*, Xerus*, Xiphias gladius*, Xiphophorus*
+Pflanze   Xanthium*, Xeranthemum*, Xylobium*, Xanthorrhoea*
+
+[Y]
+============================================================================
+Stadt     Ypern, York, Ystad, Yverdon-les-Bains, Ybbs, Yvetot, Yeovil, Yalova,
+          Yokohama, Yaoundé, Yangon, Yogyakarta, Yantai, Yinchuan, Yamagata, Yuma,
+          Yellowknife, Yamoussoukro, Yichang
+Land      –
+Fluss     Yonne, Yser, Ybbs, Yare, Ystwyth, Yukon, Yellowstone, Yamuna, Yarra,
+          Yalu, Yarkon, Yarmuk
+Beruf     Yogalehrer, Yogatherapeut, Yachtkapitän, Yachtmakler, YouTuber
+Tier      Yak, Yorkshire Terrier, Yeti-Krabbe
+Pflanze   Ysop, Yucca, Yams, Yacon, Ylang-Ylang, Yuzu
+
+[Z]
+============================================================================
+Stadt     Zwickau, Zittau, Zweibrücken, Zülpich, Zeitz, Zossen, Zerbst, Zirndorf,
+          Zella-Mehlis, Zwingenberg, Zschopau, Zehdenick, Zell, Zörbig, Zwenkau,
+          Zwiesel, Ziesar, Zeulenroda-Triebes, Zarrentin, Zierenberg
+Land      Zypern, Zentralafrikanische Republik
+Fluss     Zwickauer Mulde, Zschopau, Zorge, Zusam, Zenn, Zaber, Zwönitz, Ziese,
+          Ziller, Zihl, Zala, Zeta, Zrmanja, Zanskar
+Beruf     Zahnarzt, Zimmermann, Zoologischer Präparator, Zahntechniker,
+          Zugbegleiter, Zweiradmechaniker, Zoologe, Zerspanungsmechaniker,
+          Zeitungszusteller, Zeichner, Zirkusartist, Zootierpfleger, Zinngießer,
+          Zuckerbäcker, Zupfinstrumentenmacher, Zytologe, Zeitungsredakteur,
+          Zollbeamter, Zugführer, Zementwerker
+Tier      Ziege, Zaunkönig, Zander, Zecke, Zauneidechse, Zilpzalp, Zitronenfalter,
+          Ziesel, Zwergfledermaus, Zwergtaucher, Zwergmaus, Zwergspecht, Zebra,
+          Zebrafink, Zebrahai, Zebu, Zitteraal, Zibetkatze, Zwergflusspferd
+Pflanze   Zwiebel, Zitterpappel, Zinnkraut, Zaunwinde, Zaunrübe, Ziest, Zichorie,
+          Zuckerrübe, Zinnie, Zwetschge, Zucchini, Zeder, Zypresse,
+          Zitronenmelisse, Zitronenbaum, Zuckerrohr, Zimtbaum, Zimmerlinde,
+          Zierquitte, Zierlauch

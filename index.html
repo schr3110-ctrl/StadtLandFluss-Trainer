@@ -34,6 +34,15 @@
         </div>
       </section>
 
+      <nav class="mode-switch" aria-label="Spielmodus">
+        <button class="mode-button active" id="challengeModeButton" type="button" aria-pressed="true">
+          Challenge
+        </button>
+        <button class="mode-button" id="trainingModeButton" type="button" aria-pressed="false">
+          Trainingsmodus
+        </button>
+      </nav>
+
       <section class="challenge-card" id="challengeCard">
         <div class="challenge-top">
           <span class="challenge-label">Challenge</span>
@@ -47,6 +56,30 @@
           <div id="answerFields" class="answer-grid"></div>
           <button class="primary-button" id="submitButton" type="submit">Antworten prüfen</button>
         </form>
+      </section>
+
+      <section class="training-panel" id="trainingPanel" hidden>
+        <div class="training-controls">
+          <label>
+            Buchstabe
+            <select id="trainingLetter"></select>
+          </label>
+          <label>
+            Kategorie
+            <select id="trainingCategory"></select>
+          </label>
+        </div>
+        <div class="training-examples-heading">
+          <h2 id="trainingTitle">Beispiele</h2>
+          <span id="trainingCount"></span>
+        </div>
+        <ol class="example-list" id="exampleList"></ol>
+        <p class="empty-examples" id="emptyExamples" hidden>
+          Für diese Kombination gibt es in der Liste keine passenden Beispiele.
+        </p>
+        <p class="example-note" id="scientificNameNote" hidden>
+          * Wissenschaftlicher Name. Ob solche Namen zählen, sollte vorab vereinbart werden.
+        </p>
       </section>
 
       <section class="stats-grid" aria-label="Lernstatistik">
@@ -101,6 +134,7 @@
         <div id="resultList"></div>
       </section>
     </main>
+    <script src="vocabularies.js"></script>
     <script src="app.js"></script>
   </body>
 </html>

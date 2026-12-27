@@ -1,20 +1,12 @@
 const categories = ["Stadt", "Land", "Fluss", "Beruf", "Tier", "Pflanze"];
-const letters = ["A", "B", "D", "F", "K", "M", "S", "T"];
-
-const vocabularies = {
-  Stadt: ["Mainz", "München", "Marburg", "Mannheim", "Münster", "Moers"],
-  Land: ["Mali", "Mexiko", "Marokko", "Malaysia", "Montenegro", "Moldau"],
-  Fluss: ["Main", "Mosel", "Mur", "Moldau", "Mississippi", "Mariza"],
-  Beruf: ["Maurer", "Mechaniker", "Maler", "Manager", "Mathematiker", "Moderator"],
-  Tier: ["Maus", "Marder", "Mammut", "Makrele", "Marabu", "Mungo"],
-  Pflanze: ["Maulbeerbaum", "Mohn", "Minze", "Mais", "Mangold", "Magnolie"]
-};
+const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
 
 const state = {
-  letterIndex: 5,
+  letterIndex: 12,
   seconds: 60,
   timerId: null,
-  todayScore: 0
+  todayScore: 0,
+  mode: "challenge"
 };
 
 const answerFields = document.querySelector("#answerFields");
@@ -23,6 +15,13 @@ const timerDisplay = document.querySelector("#timer");
 const answerForm = document.querySelector("#answerForm");
 const resultPanel = document.querySelector("#resultPanel");
 const resultList = document.querySelector("#resultList");
+const challengeCard = document.querySelector("#challengeCard");
+const trainingPanel = document.querySelector("#trainingPanel");
+const trainingLetter = document.querySelector("#trainingLetter");
+const trainingCategory = document.querySelector("#trainingCategory");
+const exampleList = document.querySelector("#exampleList");
+const trainingCount = document.querySelector("#trainingCount");
+const emptyExamples = document.querySelector("#emptyExamples");
 
 function renderFields() {
   answerFields.innerHTML = categories.map((category) => `
@@ -37,7 +36,7 @@ function renderFields() {
 function setLetter(letter) {
   letterDisplay.textContent = letter;
   renderFields();
-  resetTimer();
+  if (state.mode === "challenge") resetTimer();
 }
 
 function resetTimer() {
@@ -71,7 +70,7 @@ function evaluateAnswer(category, answer) {
     return { valid: false, points: 0, reason: "Falscher Anfangsbuchstabe" };
   }
 
-  const knownAnswers = vocabularies[category].map(normalize);
+  const knownAnswers = vocabularies[category].map((word) => normalize(word.replace(/\*+$/, "")));
   const isKnown = knownAnswers.includes(normalize(answer));
   const uniqueExtra = normalize(answer).length >= 3;
   if (!uniqueExtra) return { valid: false, points: 0, reason: "Zu kurz" };
@@ -84,6 +83,7 @@ function evaluateAnswer(category, answer) {
 }
 
 function evaluateAnswers(timeExpired = false) {
+  if (state.mode !== "challenge") return;
   clearInterval(state.timerId);
   let total = 0;
   let weakCount = 0;
@@ -115,6 +115,44 @@ function evaluateAnswers(timeExpired = false) {
   }
 }
 
+function renderTrainingExamples() {
+  const letter = trainingLetter.value;
+  const category = trainingCategory.value;
+  const examples = vocabularies[category]
+    .filter((word) => normalize(word).startsWith(normalize(letter)))
+    .slice(0, 20);
+
+  document.querySelector("#trainingTitle").textContent = `${category} mit ${letter}`;
+  trainingCount.textContent = `${examples.length} ${examples.length === 1 ? "Beispiel" : "Beispiele"}`;
+  exampleList.replaceChildren(...examples.map((word) => {
+    const item = document.createElement("li");
+    item.textContent = word;
+    return item;
+  }));
+  emptyExamples.hidden = examples.length > 0;
+  exampleList.hidden = examples.length === 0;
+  document.querySelector("#scientificNameNote").hidden =
+    !examples.some((word) => /\*$/.test(word));
+}
+
+function setMode(mode) {
+  state.mode = mode;
+  const isTraining = mode === "training";
+  clearInterval(state.timerId);
+  challengeCard.hidden = isTraining;
+  trainingPanel.hidden = !isTraining;
+  document.querySelector("#challengeModeButton").classList.toggle("active", !isTraining);
+  document.querySelector("#challengeModeButton").setAttribute("aria-pressed", String(!isTraining));
+  document.querySelector("#trainingModeButton").classList.toggle("active", isTraining);
+  document.querySelector("#trainingModeButton").setAttribute("aria-pressed", String(isTraining));
+
+  if (isTraining) {
+    renderTrainingExamples();
+  } else {
+    resetTimer();
+  }
+}
+
 answerForm.addEventListener("submit", (event) => {
   event.preventDefault();
   evaluateAnswers(false);
@@ -127,6 +165,26 @@ document.querySelector("#closeResult").addEventListener("click", () => {
 document.querySelector("#themeButton").addEventListener("click", () => {
   document.body.classList.toggle("dark");
 });
+
+letters.forEach((letter) => {
+  const option = document.createElement("option");
+  option.value = letter;
+  option.textContent = letter;
+  trainingLetter.append(option);
+});
+
+categories.forEach((category) => {
+  const option = document.createElement("option");
+  option.value = category;
+  option.textContent = category;
+  trainingCategory.append(option);
+});
+
+trainingLetter.value = "M";
+trainingLetter.addEventListener("change", renderTrainingExamples);
+trainingCategory.addEventListener("change", renderTrainingExamples);
+document.querySelector("#challengeModeButton").addEventListener("click", () => setMode("challenge"));
+document.querySelector("#trainingModeButton").addEventListener("click", () => setMode("training"));
 
 document.querySelectorAll(".training-card").forEach((card) => {
   card.addEventListener("click", () => {
